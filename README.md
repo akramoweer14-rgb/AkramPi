@@ -70,7 +70,7 @@
 
   <div class="card">
     <h2>1. SDK &amp; Pioneer Authentication</h2>
-    <p>Requests <code>['username', 'payments']</code> scopes and attaches <code>onIncompletePaymentFound</code>.</p>
+    <p>Requests <code>['AkramOweer', 'GCSA5EGPZG2NL5SFOPEN4AABWRMOCHFRCGWLB6WGAZU4BK7ZW67CLA5W']</code> scopes and attaches <code>onIncompletePaymentFound</code>.</p>
     <div class="row">
       <button class="btn-purple" onclick="runAuthenticate()">Pi.authenticate()</button>
       <button class="btn-outline" onclick="checkIncomplete()">Test Incomplete Hook</button>
