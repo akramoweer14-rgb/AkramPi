@@ -1,0 +1,6 @@
+{
+  "name": "PiNexus",
+  "description": "Pi Network Hackathon companion and Pi Browser integration studio with Pi SDK v2.0 sandbox, Pi Ad Network tools, Platform API v2 verifier, and dApp bundle exporter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">PiNexus</string>
+    <string name="nav_hub">Hub</string>
+    <string name="nav_browser">Pi Browser</string>
+    <string name="nav_ads_pay">Ads &amp; Pay</string>
+    <string name="nav_checklist">Standards</string>
+    <string name="hero_badge">PI HACKATHON STANDARD</string>
+    <string name="hero_title">Seamless Pi Browser &amp; Ad Integration</string>
+    <string name="hero_subtitle">Run Pi SDK v2.0 flows, test Pi Ad Network placements, verify Platform API v2 endpoints, and export your Pi Browser dApp bundle.</string>
+    <string name="action_launch_sandbox">Launch SDK Sandbox</string>
+    <string name="action_open_pi_browser">Open in Pi Browser</string>
+    <string name="action_export_bundle">Export dApp Kit</string>
+    <string name="sandbox_mode_label">Sandbox Testnet</string>
+    <string name="mainnet_mode_label">Mainnet Mode</string>
+    <string name="cd_hero_banner">Abstract obsidian and gold Pi network horizon banner</string>
+    <string name="cd_pi_emblem">PiNexus emblem</string>
+    <string name="cd_clear_logs">Clear SDK event logs</string>
+    <string name="cd_reload_webview">Reload Pi Browser workspace</string>
+    <string name="cd_toggle_console">Toggle live SDK console</string>
+    <string name="cd_copy_content">Copy to clipboard</string>
+</resources>
